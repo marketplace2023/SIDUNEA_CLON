@@ -1,26 +1,429 @@
-@import "tailwindcss";
-@import "@repo/tailwind-config";
+@import "@repo/ui/styles.css";
 
-:root {
-  --foreground-rgb: 0, 0, 0;
-  --background-start-rgb: 214, 219, 220;
-  --background-end-rgb: 255, 255, 255;
+@source "../../../packages/ui/src";
+
+@theme {
+  --color-agd-night: #081c30;
+  --color-agd-ink: #102b46;
+  --color-agd-blue: #083d91;
+  --color-agd-line: #d6e1ec;
+  --color-agd-mist: #eef3f8;
+  --color-agd-signal: #a9ead9;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --foreground-rgb: 255, 255, 255;
-    --background-start-rgb: 0, 0, 0;
-    --background-end-rgb: 0, 0, 0;
+.agd-grid {
+  background-image:
+    linear-gradient(to right, rgb(143 183 218 / 0.13) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(143 183 218 / 0.13) 1px, transparent 1px);
+  background-size: 38px 38px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .agd-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
   }
 }
 
-body {
-  color: rgb(var(--foreground-rgb));
-  background: linear-gradient(
-      to bottom,
-      transparent,
-      rgb(var(--background-end-rgb))
-    )
-    rgb(var(--background-start-rgb));
+.agd-console {
+  min-height: 100dvh;
+  background: #f3f6fa;
+  color: #10283e;
+  font-family: var(--font-geist-sans), sans-serif;
+  --primary: #087569;
+  --primary-foreground: white;
+  --border: #dae3eb;
+  --muted-foreground: #536980;
+}
+.agd-rail {
+  background: #0b2033;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+.agd-brand,
+.agd-bar,
+.agd-account {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 20px;
+  min-height: 64px;
+}
+.agd-brand {
+  justify-content: space-between;
+  border-bottom: 1px solid #ffffff18;
+}
+.agd-bar {
+  background: white;
+  border-bottom: 1px solid #dde5ec;
+  padding: 0 16px;
+  gap: 8px;
+  min-height: 55px;
+}
+.agd-nav {
+  flex: 1;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #355269 transparent;
+}
+.agd-nav-group {
+  margin: 14px 13px;
+}
+.agd-nav-group p {
+  padding: 3px 12px 8px;
+  font-weight: 600;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #8ea9be;
+}
+.agd-nav-group a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-radius: 8px;
+  color: #c5d3e0;
+  min-height: 39px;
+  padding: 8px 12px;
+  font-size: 14px;
+  transition:
+    background 0.18s,
+    color 0.18s;
+}
+.agd-nav-group svg {
+  flex-shrink: 0;
+  color: #8faec4;
+}
+.agd-nav-group a:hover {
+  background: #16354d;
+  color: white;
+}
+.agd-nav-group a[aria-current] {
+  background: #17444c;
+  color: #8ffff0;
+  font-weight: 600;
+  box-shadow: inset 3px 0 #56dcc1;
+}
+.agd-nav-group a[aria-current] svg {
+  color: inherit;
+}
+.agd-account {
+  display: none;
+  border-top: 1px solid #ffffff18;
+  min-height: 78px;
+}
+.agd-console button:not(:disabled),
+.agd-console select {
+  cursor: pointer;
+}
+.agd-console :focus-visible {
+  outline: 2px solid #0cb8a2;
+  outline-offset: 3px;
+}
+.agd-console main {
+  overflow-wrap: anywhere;
+}
+.agd-console #operacion > section > h1 {
+  letter-spacing: -0.035em;
+}
+.agd-console #operacion > section.rounded-xl,
+.agd-console
+  #operacion
+  :where(article, section, form, div).rounded-xl.border:not([class*="bg-"]) {
+  background-color: white;
+}
+.agd-console .agd-board-grid {
+  max-width: none;
+  grid-auto-rows: auto;
+  grid-template-columns: minmax(0, 1fr);
+}
+.agd-console .agd-card {
+  border: 1px solid #dce5ed;
+  border-radius: 16px;
+  box-shadow: 0 3px 8px #12385405;
+  background: white;
+  min-width: 0;
+}
+@media (min-width: 1024px) {
+  .agd-console {
+    display: grid;
+    grid-template-columns: 244px minmax(0, 1fr);
+  }
+  .agd-rail {
+    position: sticky;
+    top: 0;
+    height: 100dvh;
+  }
+  .agd-console .agd-bar {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    backdrop-filter: blur(10px);
+    background: #ffffffd9;
+  }
+  .agd-console.is-compact {
+    grid-template-columns: 76px minmax(0, 1fr);
+  }
+  .is-compact .rail-label {
+    display: none;
+  }
+  .is-compact .agd-nav-group a {
+    justify-content: center;
+  }
+  .is-compact .agd-nav-group + .agd-nav-group {
+    padding-top: 12px;
+    border-top: 1px solid #ffffff18;
+  }
+  .agd-account {
+    display: flex;
+  }
+  .agd-bar,
+  .agd-brand {
+    min-height: 70px;
+  }
+  .agd-bar {
+    gap: 18px;
+    padding: 0 30px;
+  }
+}
+@media (min-width: 800px) {
+  .agd-console .agd-board-grid {
+    grid-template-columns: minmax(0, 1.65fr) minmax(290px, 1fr);
+  }
+}
+
+/* ===== Capa visual común de los módulos (todas las secciones de #operacion) ===== */
+@keyframes agd-rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+    filter: blur(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+@layer components {
+  .agd-console #operacion > * {
+    animation: agd-rise 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+  .agd-console #operacion > :nth-child(2) {
+    animation-delay: 0.07s;
+  }
+  .agd-console #operacion > :nth-child(n + 3) {
+    animation-delay: 0.14s;
+  }
+
+  /* Tarjetas: sombra en capas y brillo que sigue al cursor (efecto MagicCard). */
+  .agd-console
+    #operacion
+    :where(section, article, form, div, li, details, fieldset, aside):is(
+      .rounded-lg,
+      .rounded-xl,
+      .rounded-2xl
+    ).border {
+    border-color: #dbe5ee;
+    background-image: radial-gradient(
+      360px circle at var(--mx, -600px) var(--my, -600px),
+      rgb(20 184 166 / 0.09),
+      transparent 65%
+    );
+    transition:
+      border-color 0.2s,
+      box-shadow 0.25s;
+  }
+  .agd-console
+    #operacion
+    :where(section, article, form, div, details, fieldset, aside):is(
+      .rounded-xl,
+      .rounded-2xl
+    ).border:not(.border-dashed) {
+    box-shadow:
+      0 1px 2px rgb(11 32 51 / 0.04),
+      0 12px 32px -22px rgb(11 32 51 / 0.35);
+  }
+  .agd-console
+    #operacion
+    :where(section, article, form, div, li, details, fieldset, aside):is(
+      .rounded-lg,
+      .rounded-xl,
+      .rounded-2xl
+    ).border:not(.border-dashed):hover {
+    border-color: #8ad8c9;
+  }
+  .agd-console
+    #operacion
+    :where(section, article, form, div, details, fieldset, aside):is(
+      .rounded-xl,
+      .rounded-2xl
+    ).border:not(.border-dashed):hover {
+    box-shadow:
+      0 1px 2px rgb(11 32 51 / 0.05),
+      0 20px 44px -24px rgb(15 118 110 / 0.45);
+  }
+
+  /* Estados vacíos: trama de puntos e ícono. */
+  .agd-console #operacion .border-dashed {
+    border-color: #b9cbd9;
+    box-shadow: none;
+    background-color: #fbfdfe;
+    background-image: radial-gradient(#d3dfe8 1px, transparent 1px);
+    background-size: 14px 14px;
+    color: #587089;
+  }
+  .agd-console #operacion :where(p, div).border-dashed:not(:has(*)) {
+    display: grid;
+    justify-items: center;
+    gap: 8px;
+    text-align: center;
+    padding-block: 22px;
+  }
+  .agd-console #operacion :where(p, div).border-dashed:not(:has(*))::before {
+    content: "";
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230f766e' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 13h3l2 3h6l2-3h3'/%3E%3Cpath d='M4 13l2.5-7h11L20 13v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z'/%3E%3C/svg%3E")
+        center / 20px no-repeat,
+      #e6f6f3;
+    box-shadow: inset 0 0 0 1px #c4ebe3;
+  }
+
+  /* Subtítulos de sección con acento de marca. */
+  .agd-console
+    #operacion
+    h2:is(.text-lg, .text-xl, .text-2xl, .font-semibold)::before {
+    content: "";
+    display: inline-block;
+    width: 4px;
+    height: 0.95em;
+    margin-right: 0.55rem;
+    border-radius: 4px;
+    background: linear-gradient(#14b8a6, #2f8fb8);
+    vertical-align: -0.1em;
+  }
+
+  /* Enlaces de texto. */
+  .agd-console #operacion a.underline:not([class*="text-"]),
+  .agd-console #operacion a.underline.text-sm:not([class*="text-blue"]),
+  .agd-console #operacion a.underline[class*="text-blue"] {
+    color: #0f766e;
+    font-weight: 500;
+    text-decoration-color: rgb(15 118 110 / 0.35);
+    text-underline-offset: 4px;
+    transition: text-decoration-color 0.15s;
+  }
+  .agd-console #operacion a.underline:hover {
+    text-decoration-color: currentColor;
+  }
+
+  /* Filas de listas. */
+  .agd-console #operacion :is(ul, ol).divide-y > li {
+    transition: background-color 0.15s;
+  }
+  .agd-console #operacion :is(ul, ol).divide-y > li:hover {
+    background-color: #f2faf8;
+  }
+
+  /* Acordeones (details/summary). */
+  .agd-console #operacion details > summary {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    list-style: none;
+    cursor: pointer;
+  }
+  .agd-console #operacion details > summary::-webkit-details-marker {
+    display: none;
+  }
+  .agd-console #operacion details > summary::before {
+    content: "";
+    flex-shrink: 0;
+    width: 7px;
+    height: 7px;
+    margin-inline: 2px 1px;
+    border-right: 2px solid #0f766e;
+    border-bottom: 2px solid #0f766e;
+    transform: rotate(-45deg);
+    transition: transform 0.2s;
+  }
+  .agd-console #operacion details[open] > summary::before {
+    transform: rotate(45deg) translate(-1px, -1px);
+  }
+
+  /* Tablas. */
+  .agd-console #operacion table th {
+    background: #f3f7fa;
+    color: #48607a;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .agd-console #operacion table tbody tr {
+    transition: background-color 0.15s;
+  }
+  .agd-console #operacion table tbody tr:hover {
+    background: #f2faf8;
+  }
+
+  /* Campos y botones. */
+  .agd-console #operacion :where(input, select, textarea):focus-visible {
+    border-color: #14b8a6;
+    box-shadow: 0 0 0 4px rgb(20 184 166 / 0.16);
+    outline: none;
+  }
+  .agd-console [data-slot="button"][data-variant="default"] {
+    background-image: linear-gradient(135deg, #0f766e, #0e6f8a);
+    box-shadow: 0 8px 18px -10px #0f766e;
+    transition:
+      filter 0.15s,
+      box-shadow 0.2s,
+      transform 0.15s;
+  }
+  .agd-console
+    [data-slot="button"][data-variant="default"]:hover:not(:disabled) {
+    filter: brightness(1.08);
+    box-shadow: 0 12px 24px -12px #0f766e;
+  }
+  .agd-console
+    [data-slot="button"][data-variant="default"]:active:not(:disabled) {
+    transform: translateY(1px);
+  }
+  .agd-console
+    [data-slot="button"][data-variant="outline"]:hover:not(:disabled) {
+    border-color: #8ad8c9;
+    background-color: #f0fbf8;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .agd-console #operacion > * {
+    animation: none;
+  }
+}
+
+/* En papel solo queda el contenido de la página, sin menú ni controles. */
+@media print {
+  .agd-rail,
+  .agd-bar,
+  [data-print-controls] {
+    display: none !important;
+  }
+  body {
+    background: white;
+  }
+  .agd-console {
+    display: block;
+    background: white;
+  }
+  .agd-console main {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
 }

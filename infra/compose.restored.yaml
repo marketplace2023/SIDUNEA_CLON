@@ -1,0 +1,4 @@
+volumes:
+  postgres-data:
+    external: true
+    name: ${AGD_RESTORED_VOLUME:?Set AGD_RESTORED_VOLUME}

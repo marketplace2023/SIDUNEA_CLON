@@ -1,0 +1,191 @@
+import { z } from "zod";
+import { pageOf } from "../common/page.js";
+import { sessionParams } from "../identity/auth.js";
+import {
+  contract,
+  contractEdit,
+  contractEvidence,
+  contractSourceInput,
+  inbound,
+  inboundEdit,
+  inboundInput,
+  layout,
+  location,
+  locationEdit,
+  locationInput,
+  setupPageQuery,
+  site,
+  siteEdit,
+  siteInput,
+  siteSetup,
+  sourceOrder,
+  warehouse,
+  warehouseInput,
+  zone,
+  zoneInput,
+} from "./setup.js";
+
+const read = {
+  method: "get",
+  status: 200,
+  access: "permission",
+  errors: [400, 401, 403, 404],
+} as const;
+const create = {
+  method: "post",
+  status: 201,
+  access: "permission",
+  errors: [400, 401, 403, 404, 409, 422],
+} as const;
+const versioned = {
+  ...create,
+  status: 200,
+  params: sessionParams,
+  ifMatch: true,
+  errors: [...create.errors, 428],
+} as const;
+const edit = { ...versioned, method: "patch" } as const;
+
+export const agdRoutes = [
+  {
+    ...read,
+    path: "/v1/agd/sites",
+    permission: "agd.contract.read",
+    response: siteSetup,
+  },
+  {
+    ...create,
+    path: "/v1/agd/sites",
+    permission: "agd.site.manage",
+    request: siteInput,
+    response: site,
+  },
+  {
+    ...edit,
+    path: "/v1/agd/sites/{id}",
+    permission: "agd.site.manage",
+    request: siteEdit,
+    response: site,
+  },
+  {
+    ...read,
+    path: "/v1/agd/contract-sources",
+    permission: "agd.contract.draft",
+    query: setupPageQuery,
+    response: pageOf(sourceOrder),
+  },
+  {
+    ...read,
+    path: "/v1/agd/contract-evidence",
+    permission: "agd.contract.draft",
+    response: z.array(contractEvidence),
+  },
+  {
+    ...read,
+    path: "/v1/agd/contracts",
+    permission: "agd.contract.read",
+    query: setupPageQuery,
+    response: pageOf(contract),
+  },
+  {
+    ...read,
+    path: "/v1/agd/contracts/{id}",
+    permission: "agd.contract.read",
+    params: sessionParams,
+    response: contract,
+  },
+  {
+    ...create,
+    path: "/v1/agd/contracts",
+    permission: "agd.contract.draft",
+    request: contractSourceInput,
+    response: contract,
+  },
+  {
+    ...edit,
+    path: "/v1/agd/contracts/{id}",
+    permission: "agd.contract.draft",
+    request: contractEdit,
+    response: contract,
+  },
+  {
+    ...versioned,
+    path: "/v1/agd/contracts/{id}/submit",
+    permission: "agd.contract.draft",
+    response: contract,
+  },
+  {
+    ...versioned,
+    path: "/v1/agd/contracts/{id}/approve",
+    permission: "agd.contract.approve",
+    response: contract,
+  },
+  {
+    ...read,
+    path: "/v1/agd/inbound-orders",
+    permission: "agd.contract.read",
+    query: setupPageQuery,
+    response: pageOf(inbound),
+  },
+  {
+    ...read,
+    path: "/v1/agd/inbound-orders/{id}",
+    permission: "agd.contract.read",
+    params: sessionParams,
+    response: inbound,
+  },
+  {
+    ...create,
+    path: "/v1/agd/inbound-orders",
+    permission: "agd.inbound.create",
+    request: inboundInput,
+    response: inbound,
+  },
+  {
+    ...edit,
+    path: "/v1/agd/inbound-orders/{id}",
+    permission: "agd.inbound.create",
+    request: inboundEdit,
+    response: inbound,
+  },
+  {
+    ...versioned,
+    path: "/v1/agd/inbound-orders/{id}/authorize",
+    permission: "agd.inbound.authorize",
+    response: inbound,
+  },
+  {
+    ...read,
+    path: "/v1/wms/layout",
+    permission: "wms.stock.read",
+    response: layout,
+  },
+  {
+    ...create,
+    path: "/v1/wms/warehouses",
+    permission: "wms.layout.manage",
+    request: warehouseInput,
+    response: warehouse,
+  },
+  {
+    ...create,
+    path: "/v1/wms/zones",
+    permission: "wms.layout.manage",
+    request: zoneInput,
+    response: zone,
+  },
+  {
+    ...create,
+    path: "/v1/wms/locations",
+    permission: "wms.layout.manage",
+    request: locationInput,
+    response: location,
+  },
+  {
+    ...edit,
+    path: "/v1/wms/locations/{id}",
+    permission: "wms.layout.manage",
+    request: locationEdit,
+    response: location,
+  },
+] as const;
