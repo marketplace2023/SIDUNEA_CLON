@@ -1,0 +1,131 @@
+code,description,is_critical,acts_on,roles
+identity.org.manage,Editar los datos de la empresa y enviarla a revisión,false,participante,PR-030
+identity.org.verify,"Verificar, observar o suspender empresas",true,plataforma,PR-034
+identity.member.read,Ver miembros y roles,false,participante,PR-030 PR-011 PR-021 PR-034
+identity.member.manage,"Invitar, asignar rol y revocar",true,propia,PR-030
+identity.recinto.manage,Administrar recintos y cargar habilitaciones,false,participante,PR-030
+identity.authorization.review,Revisar habilitaciones de recintos,true,plataforma,PR-034
+identity.grant.manage,Conceder y revocar acceso temporal,true,propia,PR-030
+identity.recovery.approve,Aprobar la recuperación de una cuenta,true,plataforma,PR-034
+identity.catalog.manage,"Mantener unidades, monedas, tasas y feriados",true,plataforma,PR-034
+docs.document.read,Consultar documentos vinculados a lo que puede ver,false,participante,PR-001 PR-002 PR-003 PR-004 PR-005 PR-006 PR-007 PR-008 PR-009 PR-010 PR-011 PR-012 PR-013 PR-014 PR-015 PR-016 PR-017 PR-018 PR-019 PR-020 PR-021 PR-022 PR-023 PR-024 PR-025 PR-026 PR-027 PR-028 PR-029 PR-030 PR-031 PR-032 PR-033 PR-034 PR-035 PR-036 PR-037 PR-038
+docs.document.create,Cargar documentos y versiones,false,participante,PR-001 PR-002 PR-003 PR-004 PR-005 PR-006 PR-009 PR-010 PR-011 PR-012 PR-013 PR-014 PR-015 PR-016 PR-017 PR-018 PR-019 PR-022 PR-023 PR-024 PR-025 PR-026 PR-028 PR-029 PR-030 PR-034 PR-035 PR-036 PR-037 PR-038
+docs.evidence.review,"Aprobar, observar o revocar una evidencia",true,revision,PR-016 PR-028 PR-034 PR-035
+docs.type.manage,Mantener tipos documentales y retención,true,plataforma,PR-034
+ops.audit.read,Consultar y exportar la bitácora,true,propia,PR-021 PR-030 PR-033 PR-034
+ops.incident.create,Registrar un incidente,false,participante,PR-011 PR-012 PR-013 PR-014 PR-019 PR-022 PR-026 PR-030 PR-032 PR-033 PR-034
+ops.incident.manage,Asignar y cerrar incidentes,true,propia,PR-011 PR-030 PR-033
+ops.observation.create,Registrar una lectura manual,false,participante,PR-013 PR-014 PR-022 PR-024 PR-026 PR-027
+ops.job.manage,Reintentar eventos y trabajos fallidos,true,plataforma,PR-033
+ops.ticket.manage,Atender solicitudes de soporte,true,propia,PR-032
+ops.help.manage,Escribir y publicar artículos de ayuda,true,plataforma,PR-032 PR-034
+ops.reconcile.manage,Explicar diferencias de conciliación,true,propia,PR-011 PR-012 PR-026 PR-029
+ops.lake.approve,Aprobar un lote del lago,true,propia,PR-021 PR-034
+market.seller.manage,Editar el perfil público del prestador,false,participante,PR-030 PR-003
+market.listing.manage,Crear y enviar publicaciones,false,participante,PR-003 PR-010 PR-017
+market.listing.moderate,"Aprobar, rechazar o suspender publicaciones",true,plataforma,PR-031
+market.price.manage,Crear y activar listas de precios,false,participante,PR-003 PR-010 PR-017
+market.rfq.create,Solicitar cotizaciones,false,participante,PR-001 PR-002 PR-006
+market.quotation.issue,Responder solicitudes,false,participante,PR-003 PR-010 PR-017
+market.quotation.accept,Aceptar una cotización,false,participante,PR-001 PR-002 PR-006
+market.cart.manage,Usar el carrito,false,participante,PR-001 PR-002 PR-006
+market.order.confirm,Confirmar pedidos a nombre de la empresa,false,participante,PR-001 PR-002 PR-006
+market.order.read,Ver pedidos y subpedidos propios,false,participante,PR-001 PR-002 PR-003 PR-004 PR-006 PR-010 PR-011 PR-017 PR-018 PR-029 PR-030
+market.order.cancel,Cancelar un subpedido,false,participante,PR-001 PR-002 PR-003 PR-006 PR-017
+market.execution.register,Registrar la ejecución de un servicio propio,false,participante,PR-003 PR-017
+market.execution.accept,Aceptar u observar un servicio recibido,false,participante,PR-001 PR-002 PR-006
+market.review.create,Publicar una reseña verificada,false,participante,PR-001 PR-002 PR-006
+market.dispute.manage,Resolver disputas y reseñas denunciadas,true,revision,PR-031
+market.settlement.review,Revisar liquidaciones a prestadores,true,propia,PR-029
+agd.site.manage,Configurar sitio y capacidad,true,propia,PR-011 PR-012
+agd.contract.read,Ver contratos y cargos propios,false,participante,PR-002 PR-011 PR-012 PR-013 PR-014 PR-015 PR-016 PR-017 PR-018 PR-021
+agd.contract.draft,Preparar contratos,false,participante,PR-017
+agd.contract.approve,Aprobar contratos,true,propia,PR-011 PR-016
+agd.inbound.create,Preparar órdenes de ingreso,false,participante,PR-002 PR-012 PR-013
+agd.inbound.authorize,Autorizar ingresos y programar servicios,true,propia,PR-012
+agd.custody.read,Ver recepciones y custodia,false,participante,PR-002 PR-011 PR-012 PR-013 PR-014 PR-016 PR-019 PR-021 PR-022 PR-026 PR-028
+agd.gate.operate,Registrar llegadas y salidas por puerta,false,participante,PR-013 PR-020
+agd.reception.confirm,Confirmar la recepción y emitir el acta,false,participante,PR-013
+agd.discrepancy.resolve,Resolver diferencias,true,propia,PR-012 PR-016
+agd.inspection.create,Inspeccionar mercancía,false,participante,PR-014 PR-022
+agd.service.request,Solicitar un servicio adicional,false,participante,PR-002 PR-012 PR-017
+agd.charge.manage,Calcular y aprobar cargos,true,propia,PR-018
+agd.title.prepare,Preparar certificados y prendas en borrador,true,propia,PR-015
+agd.title.read,Ver certificados y prendas,false,participante,PR-002 PR-007 PR-011 PR-015 PR-016 PR-021
+agd.title.approve,Emitir certificados y liberar prendas,true,propia,PR-016
+agd.release.read,Ver órdenes de salida y sus condiciones,false,participante,PR-002 PR-011 PR-012 PR-016 PR-019 PR-021 PR-028
+agd.release.request,Solicitar o cancelar una salida,false,participante,PR-002 PR-012 PR-019
+agd.release.waive,Aprobar una justificación de «no aplica»,true,propia,PR-016
+agd.release.authorize,Autorizar una salida,true,propia,PR-011 PR-012
+agd.exit.read,Ver pases de almacén y controles de salida,false,propia,PR-011 PR-012 PR-013 PR-016 PR-019 PR-020 PR-021 PR-028 PR-039
+agd.cini.record,Registrar el pesaje y el escaneo del CINI,false,propia,PR-039
+agd.exit.control,Cotejar o retener un vehículo en el control de salida,true,propia,PR-039
+agd.dispatch.execute,Preparar y entregar,true,propia,PR-019
+wms.layout.manage,Configurar zonas y ubicaciones,true,propia,PR-026
+wms.stock.read,Consultar existencias y kardex,false,participante,PR-002 PR-011 PR-012 PR-013 PR-014 PR-019 PR-021 PR-026 PR-027
+wms.receipt.count,Contar una recepción,false,participante,PR-027
+wms.stock.move,"Ubicar, mover, dividir y reponer",false,participante,PR-026 PR-027
+wms.quarantine.open,Enviar a cuarentena,false,participante,PR-014 PR-022 PR-026 PR-027
+wms.quarantine.resolve,Resolver una cuarentena,true,propia,PR-012 PR-026
+wms.count.manage,Abrir y cerrar conteos,true,propia,PR-026
+wms.count.execute,Contar existencias,false,participante,PR-027
+wms.adjustment.request,Solicitar un ajuste de inventario,false,participante,PR-014 PR-026
+wms.adjustment.approve,Aprobar ajustes de inventario,true,propia,PR-011 PR-012
+wms.outbound.execute,"Preparar, empacar y pesar",false,participante,PR-027
+customs.manifest.read,Consultar manifiestos de carga,false,participante,PR-006 PR-023 PR-024 PR-036
+customs.manifest.file,"Registrar, transmitir y confirmar manifiestos",false,participante,PR-036
+customs.manifest.house,Desconsolidar conocimientos asignados,false,participante,PR-006
+customs.case.read,Ver expedientes autorizados,false,participante,PR-002 PR-005 PR-011 PR-012 PR-016 PR-019 PR-021 PR-028 PR-037 PR-038
+customs.case.create,Abrir un expediente,false,participante,PR-005 PR-028
+customs.case.edit,"Completar transporte, declaración y requisitos",false,participante,PR-005 PR-028
+customs.case.review,Revisar el expediente y sus evidencias,true,propia,PR-016 PR-028
+customs.evidence.record,Transcribir un hecho oficial con su documento,false,participante,PR-005 PR-028
+customs.mandate.create,Otorgar un mandato a un agente aduanal,false,participante,PR-001 PR-002 PR-030
+customs.mandate.review,Revisar mandatos de agentes,true,propia,PR-016
+customs.hold.place,Registrar una retención,true,propia,PR-016 PR-028
+customs.hold.lift,Levantar una retención,true,propia,PR-016 PR-028
+customs.catalog.manage,Configurar regímenes y requisitos,true,propia,PR-016
+customs.risk.read,"Consultar la matriz de riesgo, los canales y las multas",false,propia,PR-016 PR-021 PR-028 PR-037 PR-038
+customs.risk.manage,"Preparar la matriz de riesgo, asignar reconocedor y hacer control posterior",true,propia,PR-037
+customs.risk.approve,Publicar la matriz de riesgo,true,propia,PR-016
+customs.inspection.perform,"Reconocer la mercancía, levantar el acta y corregir la DUA",true,propia,PR-038
+customs.transit.validate,Validar la salida y la llegada de un tránsito aduanero,true,propia,PR-028 PR-038
+customs.reshipment.decide,Decidir el reembarque de bultos sobrantes,true,participante,PR-023
+customs.fine.decide,Emitir o desestimar multas aduaneras,true,propia,PR-016
+fiscal.record.read,"Ver cálculos, evidencias y libros",false,participante,PR-002 PR-011 PR-016 PR-018 PR-021 PR-028 PR-029
+fiscal.rule.draft,Preparar reglas tributarias,false,participante,PR-029
+fiscal.rule.approve,Aprobar reglas tributarias,true,propia,PR-016
+fiscal.evidence.record,Registrar evidencias fiscales,false,propia,PR-018 PR-028 PR-029
+fiscal.evidence.review,Revisar evidencias fiscales,true,propia,PR-016 PR-028 PR-029
+fiscal.book.close,Cerrar libros fiscales,true,propia,PR-029
+erp.ledger.read,"Ver facturas, asientos y saldos de la empresa",false,participante,PR-011 PR-018 PR-021 PR-029 PR-030
+erp.account.manage,"Configurar cuentas, centros y reglas contables",true,propia,PR-029
+erp.invoice.create,Preparar facturas administrativas,false,participante,PR-018
+erp.invoice.issue,Emitir facturas y notas,true,propia,PR-018
+erp.purchase.request,Solicitar compras,false,participante,PR-011 PR-012 PR-022 PR-026 PR-029
+erp.purchase.approve,Aprobar compras y facturas de proveedor,true,propia,PR-011 PR-030
+erp.entry.post,Contabilizar y revertir asientos,true,propia,PR-029
+erp.period.close,Cerrar períodos,true,propia,PR-029
+payments.evidence.create,Registrar un comprobante de pago,false,participante,PR-001 PR-002 PR-006 PR-018
+payments.payment.review,Aprobar y aplicar pagos recibidos,true,propia,PR-018 PR-029
+payments.bank.reconcile,Cargar extractos y conciliar,true,propia,PR-029
+payments.order.prepare,Preparar pagos a terceros,false,participante,PR-018
+payments.order.authorize,Autorizar pagos a terceros,true,propia,PR-011 PR-030
+tos.operation.read,Ver la operación de la terminal,false,participante,PR-004 PR-023 PR-024 PR-025
+tos.call.manage,Registrar escalas,false,participante,PR-023
+tos.berth.plan,Planificar muelles,false,participante,PR-023
+tos.berth.approve,Aprobar planes de muelle,true,propia,PR-030
+tos.job.manage,Asignar equipos y trabajos,false,participante,PR-023
+tos.cargo.operate,Registrar carga y descarga,false,participante,PR-024
+tos.yard.operate,Ubicar y mover contenedores,false,participante,PR-024
+tos.gate.book,Reservar citas de camión,false,participante,PR-004 PR-023
+tos.gate.operate,"Registrar entradas, salidas y pesajes",false,participante,PR-025
+tos.hold.place,Retener o levantar un contenedor,true,propia,PR-030
+lms.record.read,"Ver matrículas, resultados y competencias",false,participante,PR-008 PR-009 PR-010 PR-011 PR-012 PR-026 PR-030
+lms.course.author,Escribir cursos y evaluaciones,false,participante,PR-009 PR-010
+lms.course.publish,Publicar una versión,false,participante,PR-010
+lms.enrollment.manage,Matricular personas,false,participante,PR-010 PR-030
+lms.attempt.grade,Calificar evaluaciones,false,participante,PR-009
+lms.certificate.revoke,Revocar constancias,false,participante,PR-010
+lms.competency.validate,Validar o revocar competencias,true,propia,PR-011 PR-026 PR-030
+ops.message.read,Ver y contestar mensajes electrónicos,false,participante,PR-002 PR-004 PR-011 PR-012 PR-013 PR-018 PR-019 PR-021 PR-023 PR-024 PR-025 PR-028 PR-029 PR-030 PR-036

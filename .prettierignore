@@ -1,0 +1,11 @@
+node_modules
+.next
+.next-e2e
+.turbo
+dist
+pnpm-lock.yaml
+next-env.d.ts
+dist-worker
+playwright-report
+test-results
+*.sql

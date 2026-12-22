@@ -1,0 +1,40 @@
+profile_code,code,name,org_kinds,scope,requires_mfa,home_path,stage
+PR-001,comprador,"Comprador, importador o exportador",cliente agd terminal transportista operador_logistico proveedor naviera,organizacion,false,/app/compras,E2
+PR-002,depositante,Depositante o consignatario,cliente proveedor operador_logistico,organizacion,false,/app/depositos,E3
+PR-003,vendedor,Vendedor o prestador,agd terminal transportista agente_aduanal operador_logistico proveedor aseguradora academia,organizacion,false,/app/ventas,E2
+PR-004,transportista,Transportista,transportista,organizacion,false,/app/transporte,E6
+PR-005,agente_aduanal,Agente aduanal,agente_aduanal,organizacion,true,/app/aduanas,E4
+PR-006,operador_logistico,Operador logístico,operador_logistico,organizacion,false,/app/logistica,E2
+PR-007,acreedor,Acreedor prendario autorizado,financiera,organizacion,true,/app/garantias,E5
+PR-008,alumno,Alumno,academia agd terminal transportista agente_aduanal operador_logistico cliente,organizacion,false,/app/aprendizaje,E7
+PR-009,instructor,Instructor,academia,organizacion,false,/app/instructor,E7
+PR-010,academia,Academia,academia,organizacion,false,/app/academia,E7
+PR-011,agd_gerente,Gerente AGD,agd,organizacion,true,/app/agd/gerencia,E3
+PR-012,agd_operaciones,Jefe de operaciones AGD,agd,recinto,true,/app/agd/operaciones,E3
+PR-013,agd_recepcion,Recepcionista AGD,agd,recinto,false,/app/agd/recepcion,E3
+PR-014,agd_custodio,Custodio AGD,agd,recinto,false,/app/agd/custodia,E3
+PR-015,agd_certificados,Oficial de certificados AGD,agd,organizacion,true,/app/agd/titulos,E5
+PR-016,agd_juridico,Jurídico y cumplimiento AGD,agd,organizacion,true,/app/agd/juridico,E3
+PR-017,agd_comercial,Comercial AGD,agd,organizacion,false,/app/agd/comercial,E3
+PR-018,finanzas,Caja y finanzas AGD o prestador,agd terminal transportista agente_aduanal operador_logistico proveedor academia plataforma,organizacion,true,/app/agd/finanzas,E3
+PR-019,agd_despacho,Despacho AGD,agd,recinto,true,/app/agd/despacho,E4
+PR-020,agd_puerta,Vigilancia y puerta AGD,agd,recinto,false,/app/agd/gate,E4
+PR-021,agd_auditor,Auditor AGD,agd,organizacion,true,/app/agd/auditoria,E3
+PR-022,agd_hse,Mantenimiento y HSE AGD,agd,recinto,false,/app/agd/hse,E3
+PR-023,tos_planificador,Planificador TOS,terminal,recinto,false,/app/tos/plan,E6
+PR-024,tos_patio,Operador de patio TOS,terminal,recinto,false,/app/tos/patio,E6
+PR-025,tos_puerta,Operador de puerta TOS,terminal,recinto,false,/app/tos/gate,E6
+PR-026,wms_supervisor,Supervisor WMS,agd,recinto,true,/app/wms/supervisor,E3
+PR-027,wms_operario,Operario WMS,agd,recinto,false,/app/wms/operacion,E3
+PR-028,aduana_coordinador,Coordinador aduanero,agd,organizacion,true,/app/aduanas/coordinacion,E4
+PR-029,erp_contador,Contador ERP,agd terminal transportista agente_aduanal operador_logistico proveedor academia plataforma,organizacion,true,/app/erp/contabilidad,E4
+PR-030,org_admin,Administrador de organización,agd terminal transportista agente_aduanal operador_logistico proveedor aseguradora academia cliente naviera financiera plataforma,organizacion,true,/app/organizacion,E1
+PR-031,moderador,Moderador del marketplace,plataforma,plataforma,true,/app/moderacion,E2
+PR-032,soporte,Soporte,plataforma,plataforma,true,/app/soporte,E2
+PR-033,ti,Administrador técnico,plataforma,plataforma,true,/app/ti,E1
+PR-034,superadmin,Superadministrador,plataforma,plataforma,true,/app/administracion,E1
+PR-035,revisor_documental,Revisor documental autorizado,agd plataforma agente_aduanal,organizacion,true,/app/revision-documental,E1
+PR-036,naviera,"Naviera, aerolínea o porteador",naviera,organizacion,false,/app/manifiestos,E4
+PR-037,riesgo_aduanero,Administrador de riesgo aduanero,agd,organizacion,true,/app/aduanas/selectividad,E4
+PR-038,reconocedor,Reconocedor aduanero,agd,organizacion,true,/app/aduanas/reconocimientos,E4
+PR-039,resguardo,Resguardo aduanero,agd,recinto,true,/app/aduanas/resguardo,E4

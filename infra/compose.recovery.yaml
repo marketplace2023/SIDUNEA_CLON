@@ -1,0 +1,15 @@
+services:
+  postgres:
+    volumes:
+      - recovery-data:/archive
+    entrypoint:
+      - bash
+      - -ec
+      - |
+        install -d -m 700 -o postgres -g postgres /archive/wal /archive/base /archive/points
+        exec docker-entrypoint.sh postgres -c archive_mode=on -c archive_timeout=300s \
+          -c 'archive_command=if test -f /archive/wal/%f; then cmp %p /archive/wal/%f; else cp %p /archive/wal/%f.tmp && sync /archive/wal/%f.tmp && mv /archive/wal/%f.tmp /archive/wal/%f && sync -f /archive/wal; fi'
+volumes:
+  recovery-data:
+    name: ${AGD_ARCHIVE_VOLUME:?Set AGD_ARCHIVE_VOLUME}
+    external: true

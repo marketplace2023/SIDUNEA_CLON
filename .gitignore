@@ -10,6 +10,7 @@ coverage
 
 # next.js
 .next/
+.next-e2e/
 out/
 build
 .swc/
@@ -34,3 +35,14 @@ yarn-error.log*
 
 # ui
 dist/
+
+# Local AGD services and test output
+.env
+.env.api
+.env.worker
+var/
+.next-workflow-demo/
+dist-worker/
+playwright-report/
+test-results/
+road_map/*.pdf

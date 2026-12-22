@@ -2,6 +2,9 @@ packages:
   - "apps/*"
   - "packages/*"
 
-allowBuilds:
-  "@parcel/watcher": true
-  "pnpm": true
+onlyBuiltDependencies:
+  - "@parcel/watcher"
+  - "@tailwindcss/oxide"
+  - "sharp"
+  - "@swc/core"
+  - "esbuild"

@@ -5,10 +5,12 @@
     "build": {
       "dependsOn": ["^build"],
       "inputs": ["$TURBO_DEFAULT$", ".env*"],
-      "outputs": ["dist/**", ".next/**", "!.next/cache/**", "!.next/dev/**"]
+      "outputs": ["dist/**", ".next/**", "!.next/cache/**", "!.next/dev/**"],
+      "env": ["AGD_E2E", "API_URL", "NODE_ENV"]
     },
     "lint": {
-      "dependsOn": ["^lint"]
+      "dependsOn": ["^lint"],
+      "env": ["AGD_E2E", "API_URL", "NODE_ENV"]
     },
     "check-types": {
       "dependsOn": ["^build", "^check-types"]
@@ -17,6 +19,45 @@
       "dependsOn": ["^build"],
       "cache": false,
       "persistent": true
+    },
+    "test": {
+      "dependsOn": ["^build"],
+      "cache": false,
+      "passThroughEnv": ["TEST_ADMIN_URL"]
+    },
+    "test:load": {
+      "dependsOn": ["build"],
+      "cache": false,
+      "passThroughEnv": [
+        "AGD_LOAD_PROFILE",
+        "AGD_LOAD_CLAMAV_PORT",
+        "AGD_LOAD_API_PROCESSES",
+        "AGD_LOAD_REPORT"
+      ]
+    },
+    "check-deps": {
+      "dependsOn": ["^build"]
+    },
+    "test:load:delivery": {
+      "dependsOn": ["^build"],
+      "cache": false,
+      "passThroughEnv": ["AGD_LOAD_PROFILE", "AGD_LOAD_REPORT"]
+    },
+    "dev:worker": {
+      "dependsOn": ["^build"],
+      "cache": false,
+      "persistent": true
+    },
+    "api#dev": {
+      "dependsOn": ["^build"],
+      "cache": false,
+      "persistent": true,
+      "with": ["api#dev:worker"]
+    },
+    "test:e2e": {
+      "dependsOn": ["api#build", "^build"],
+      "cache": false,
+      "passThroughEnv": ["CI", "DATABASE_URL", "CLAMAV_HOST", "CLAMAV_PORT"]
     }
   }
 }

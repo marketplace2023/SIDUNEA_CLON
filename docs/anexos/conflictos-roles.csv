@@ -1,0 +1,30 @@
+profile_a,profile_b,reason
+PR-011,PR-019,Quien entrega no autoriza la salida
+PR-012,PR-019,Quien entrega no autoriza la salida
+PR-016,PR-019,Quien entrega no levanta retenciones
+PR-011,PR-016,Quien justifica una condición no autoriza la salida
+PR-012,PR-016,Quien justifica una condición no autoriza la salida
+PR-011,PR-027,Quien cuenta no aprueba el ajuste
+PR-012,PR-027,Quien cuenta no aprueba el ajuste
+PR-026,PR-027,Quien cuenta no aprueba el ajuste
+PR-011,PR-018,Quien prepara un pago no lo autoriza
+PR-018,PR-030,Quien prepara un pago no lo autoriza
+PR-005,PR-028,Quien prepara el expediente no lo revisa
+PR-015,PR-016,Quien prepara un título no lo emite
+PR-011,PR-021,La auditoría no participa en la operación
+PR-012,PR-021,La auditoría no participa en la operación
+PR-013,PR-021,La auditoría no participa en la operación
+PR-014,PR-021,La auditoría no participa en la operación
+PR-015,PR-021,La auditoría no participa en la operación
+PR-016,PR-021,La auditoría no participa en la operación
+PR-017,PR-021,La auditoría no participa en la operación
+PR-018,PR-021,La auditoría no participa en la operación
+PR-019,PR-021,La auditoría no participa en la operación
+PR-020,PR-021,La auditoría no participa en la operación
+PR-021,PR-022,La auditoría no participa en la operación
+PR-021,PR-026,La auditoría no participa en la operación
+PR-021,PR-027,La auditoría no participa en la operación
+PR-021,PR-028,La auditoría no participa en la operación
+PR-021,PR-029,La auditoría no participa en la operación
+PR-031,PR-033,El acceso a la infraestructura se separa del gobierno de la plataforma
+PR-033,PR-034,El acceso a la infraestructura se separa del gobierno de la plataforma

@@ -1,0 +1,145 @@
+code,engine,name,sensitivity,requires_expiry
+AGD-LEV-MKT-001,MKT,Alta de comprador y prestador,confidencial,false
+AGD-LEV-MKT-002,MKT,Catálogo de servicios y publicación,publico,false
+AGD-LEV-MKT-003,MKT,Tarifario y ofertas,interno,false
+AGD-LEV-MKT-004,MKT,Solicitud RFQ,interno,false
+AGD-LEV-MKT-005,MKT,Cotización y desglose,interno,false
+AGD-LEV-MKT-006,MKT,Carrito multivendedor,interno,false
+AGD-LEV-MKT-007,MKT,Orden padre,interno,false
+AGD-LEV-MKT-008,MKT,Subórdenes por prestador,interno,false
+AGD-LEV-MKT-009,MKT,Orden de servicio y aceptación,interno,false
+AGD-LEV-MKT-010,MKT,Conformidad de ejecución,interno,false
+AGD-LEV-MKT-011,MKT,Evidencia de pago aportada,confidencial,false
+AGD-LEV-MKT-012,MKT,Regla y cálculo de comisión,interno,false
+AGD-LEV-MKT-013,MKT,Liquidación por prestador,interno,false
+AGD-LEV-MKT-014,MKT,Reclamos y controversias,interno,false
+AGD-LEV-MKT-015,MKT,Pago parcial y saldo,interno,false
+AGD-LEV-MKT-016,MKT,Valoración y moderación,interno,false
+AGD-LEV-MKT-017,MKT,Ticket de soporte,interno,false
+AGD-LEV-MKT-018,MKT,Reporte comercial y KPI,interno,false
+AGD-AGD-DOC-INF-001,AGD,Registro del depositante / cliente,confidencial,false
+AGD-AGD-DOC-INF-002,AGD,"Mandato, autorización y poderes",confidencial,true
+AGD-AGD-DOC-INF-003,AGD,Solicitud de servicio / RFQ,interno,false
+AGD-AGD-DOC-INF-004,AGD,Contrato de depósito,confidencial,true
+AGD-AGD-DOC-INF-005,AGD,Prealerta y orden de ingreso,interno,false
+AGD-AGD-DOC-INF-006,AGD,Acta de recepción de mercancía,interno,false
+AGD-AGD-DOC-INF-007,AGD,Inventario inicial y detalle de lotes,interno,false
+AGD-AGD-DOC-INF-008,AGD,Reporte de inspección y condición,interno,false
+AGD-AGD-DOC-INF-009,AGD,Constancia de custodia y ubicación,interno,false
+AGD-AGD-DOC-INF-010,AGD,Certificado de depósito,confidencial,false
+AGD-AGD-DOC-INF-011,AGD,Bono de prenda / garantía,confidencial,false
+AGD-AGD-DOC-INF-012,AGD,Orden de servicio AGD,interno,false
+AGD-AGD-DOC-INF-013,AGD,"Tarifas, cotización y facturación administrativa",interno,false
+AGD-AGD-DOC-INF-014,AGD,Acta de diferencias e incidencias,interno,false
+AGD-AGD-DOC-INF-015,AGD,Orden de despacho / retiro,interno,false
+AGD-AGD-DOC-INF-016,AGD,Checklist de liberación y entrega,interno,false
+AGD-AGD-DOC-INF-017,AGD,"Acta de entrega, salida y cierre",interno,false
+AGD-AGD-DOC-INF-018,AGD,"Evidencias, anexos, trazabilidad y auditoría",interno,false
+AGD-WMS-DOC-INF-001,WMS,Maestro de almacenes y ubicaciones,interno,false
+AGD-WMS-DOC-INF-002,WMS,ASN / prealerta,interno,false
+AGD-WMS-DOC-INF-003,WMS,EIR y acta de recepción,interno,false
+AGD-WMS-DOC-INF-004,WMS,Registro de conteo y discrepancias,interno,false
+AGD-WMS-DOC-INF-005,WMS,Etiqueta de unidad logística,interno,false
+AGD-WMS-DOC-INF-006,WMS,Acta de cuarentena y revisión,interno,false
+AGD-WMS-DOC-INF-007,WMS,Orden y confirmación putaway,interno,false
+AGD-WMS-DOC-INF-008,WMS,Registro de traslado interno,interno,false
+AGD-WMS-DOC-INF-009,WMS,Kardex por propietario y lote,interno,false
+AGD-WMS-DOC-INF-010,WMS,Registro de reserva,interno,false
+AGD-WMS-DOC-INF-011,WMS,Hoja de conteo ciego y reconteo,interno,false
+AGD-WMS-DOC-INF-012,WMS,Acta de ajuste autorizado,interno,false
+AGD-WMS-DOC-INF-013,WMS,Orden de picking FIFO/FEFO,interno,false
+AGD-WMS-DOC-INF-014,WMS,Lista de empaque / packing,interno,false
+AGD-WMS-DOC-INF-015,WMS,Registro de staging y pesaje,interno,false
+AGD-WMS-DOC-INF-016,WMS,Orden AGD y checklist de expedición,interno,false
+AGD-WMS-DOC-INF-017,WMS,Registro de expedición y devolución,interno,false
+AGD-WMS-DOC-INF-018,WMS,Bitácora de conservación y conciliación,interno,false
+AGD-TOS-DOC-INF-001,TOS,Registro de escala y agenda ETA/ETD,interno,false
+AGD-TOS-DOC-INF-002,TOS,Plan de atraque y asignación de muelles,interno,false
+AGD-TOS-DOC-INF-003,TOS,Plan de grúas y órdenes de trabajo,interno,false
+AGD-TOS-DOC-INF-004,TOS,Bay plan y plan de estiba,interno,false
+AGD-TOS-DOC-INF-005,TOS,Manifiesto y BL aportados,interno,false
+AGD-TOS-DOC-INF-006,TOS,Registro de carga y descarga,interno,false
+AGD-TOS-DOC-INF-007,TOS,Ficha del contenedor,interno,false
+AGD-TOS-DOC-INF-008,TOS,Mapa de patio y capacidad,interno,false
+AGD-TOS-DOC-INF-009,TOS,Orden de reserva y movimiento,interno,false
+AGD-TOS-DOC-INF-010,TOS,Inspección y bitácora de equipos,interno,true
+AGD-TOS-DOC-INF-011,TOS,Registro reefer y alarmas (extensión),interno,false
+AGD-TOS-DOC-INF-012,TOS,Cita de camión y cupo gate,interno,false
+AGD-TOS-DOC-INF-013,TOS,Registro gate-in y verificación,interno,false
+AGD-TOS-DOC-INF-014,TOS,Comprobante de pesaje,interno,false
+AGD-TOS-DOC-INF-015,TOS,EIR y registro gate-out,interno,false
+AGD-TOS-DOC-INF-016,TOS,Orden de transferencia terminal-AGD,interno,false
+AGD-TOS-DOC-INF-017,TOS,Acta de recepción y discrepancias,interno,false
+AGD-TOS-DOC-INF-018,TOS,"Expediente de restricciones, acuses y cierre",interno,false
+AGD-LMS-DOC-INF-001,LMS,Ficha de academia e instructor,interno,false
+AGD-LMS-DOC-INF-002,LMS,Ficha de curso y programa,publico,false
+AGD-LMS-DOC-INF-003,LMS,Contenidos y versión de lección,interno,false
+AGD-LMS-DOC-INF-004,LMS,Acta de revisión y publicación,interno,false
+AGD-LMS-DOC-INF-005,LMS,Orden y evidencia comercial,interno,false
+AGD-LMS-DOC-INF-006,LMS,Registro de matrícula,interno,false
+AGD-LMS-DOC-INF-007,LMS,Registro de cohorte y cupos,interno,false
+AGD-LMS-DOC-INF-008,LMS,Registro de progreso,interno,false
+AGD-LMS-DOC-INF-009,LMS,Banco de preguntas versionado,interno,false
+AGD-LMS-DOC-INF-010,LMS,Acta de intento y evaluación,restringido,false
+AGD-LMS-DOC-INF-011,LMS,Registro de calificación y revisión,restringido,false
+AGD-LMS-DOC-INF-012,LMS,Rúbrica de evaluación práctica,interno,false
+AGD-LMS-DOC-INF-013,LMS,Evidencia de práctica supervisada,restringido,false
+AGD-LMS-DOC-INF-014,LMS,Constancia de formación verificable,interno,false
+AGD-LMS-DOC-INF-015,LMS,Acta de revocación de constancia,interno,false
+AGD-LMS-DOC-INF-016,LMS,Matriz puesto-competencia-curso,interno,false
+AGD-LMS-DOC-INF-017,LMS,Plan de recertificación y alertas,interno,false
+AGD-LMS-DOC-INF-018,LMS,Reporte académico y conciliación,interno,false
+AGD-ERP-DOC-INF-001,ERP,Maestro de clientes y proveedores,confidencial,false
+AGD-ERP-DOC-INF-002,ERP,Solicitud y cotización comercial,confidencial,false
+AGD-ERP-DOC-INF-003,ERP,Contrato y orden de servicio,confidencial,false
+AGD-ERP-DOC-INF-004,ERP,Orden de compra y abastecimiento,confidencial,false
+AGD-ERP-DOC-INF-005,ERP,Recepción administrativa y conformidad,confidencial,false
+AGD-ERP-DOC-INF-006,ERP,Factura administrativa emitida,confidencial,false
+AGD-ERP-DOC-INF-007,ERP,Nota de débito y nota de crédito,confidencial,false
+AGD-ERP-DOC-INF-008,ERP,Recibo y comprobante de cobro,confidencial,false
+AGD-ERP-DOC-INF-009,ERP,Orden de pago y egreso,confidencial,false
+AGD-ERP-DOC-INF-010,ERP,Conciliación bancaria,confidencial,false
+AGD-ERP-DOC-INF-011,ERP,Comprobante contable / asiento,confidencial,false
+AGD-ERP-DOC-INF-012,ERP,Presupuesto y centro de costo,confidencial,false
+AGD-ERP-DOC-INF-013,ERP,Liquidación de comisiones y tarifas,confidencial,false
+AGD-ERP-DOC-INF-014,ERP,Activo fijo y mantenimiento administrativo,confidencial,false
+AGD-ERP-DOC-INF-015,ERP,Nómina y soporte laboral interno,restringido,false
+AGD-ERP-DOC-INF-016,ERP,Reporte financiero y KPI,confidencial,false
+AGD-ERP-DOC-INF-017,ERP,"Evidencias, anexos y expediente contable",confidencial,false
+AGD-ERP-DOC-INF-018,ERP,"Cierre contable, revisión y auditoría",confidencial,false
+AGD-SID-DOC-INF-001,SID,"Mandato, RIF y habilitación del recinto",confidencial,true
+AGD-SID-DOC-INF-002,SID,Expediente aduanero local,confidencial,false
+AGD-SID-DOC-INF-003,SID,Manifiesto de carga,confidencial,false
+AGD-SID-DOC-INF-004,SID,BL máster / house,confidencial,false
+AGD-SID-DOC-INF-005,SID,Factura comercial,confidencial,false
+AGD-SID-DOC-INF-006,SID,Lista de empaque,confidencial,false
+AGD-SID-DOC-INF-007,SID,Certificado de origen,confidencial,true
+AGD-SID-DOC-INF-008,SID,Seguro y flete,confidencial,true
+AGD-SID-DOC-INF-009,SID,"Prealerta, EIR y acta de recepción",confidencial,false
+AGD-SID-DOC-INF-010,SID,Acta de discrepancia y localización,confidencial,false
+AGD-SID-DOC-INF-011,SID,DUA referencial y partidas,confidencial,false
+AGD-SID-DOC-INF-012,SID,Declaración y acuse oficial aportado,confidencial,false
+AGD-SID-DOC-INF-013,SID,"Permisos, licencias y certificados sanitarios",confidencial,true
+AGD-SID-DOC-INF-014,SID,Soportes de régimen y garantías,confidencial,true
+AGD-SID-DOC-INF-015,SID,Liquidación referencial y liquidación oficial aportada,confidencial,false
+AGD-SID-DOC-INF-016,SID,Comprobante de pago y retenciones,confidencial,false
+AGD-SID-DOC-INF-017,SID,Evidencias de reconocimiento y levante aportado,confidencial,false
+AGD-SID-DOC-INF-018,SID,"Checklist de despacho, acta de entrega y cierre",confidencial,false
+AGD-SEN-DOC-INF-001,SEN,"RIF, datos del contribuyente y verificación",confidencial,true
+AGD-SEN-DOC-INF-002,SEN,Expediente fiscal del contribuyente,confidencial,false
+AGD-SEN-DOC-INF-003,SEN,"Mandato, representación y autorizaciones",confidencial,true
+AGD-SEN-DOC-INF-004,SEN,Calendario de obligaciones tributarias,confidencial,false
+AGD-SEN-DOC-INF-005,SEN,Reglas tributarias y parametrización,confidencial,false
+AGD-SEN-DOC-INF-006,SEN,Factura administrativa y evidencia fiscal,confidencial,false
+AGD-SEN-DOC-INF-007,SEN,Nota de débito y nota de crédito,confidencial,false
+AGD-SEN-DOC-INF-008,SEN,Comprobante de pago y soporte bancario,confidencial,false
+AGD-SEN-DOC-INF-009,SEN,Comprobante de retención IVA,confidencial,false
+AGD-SEN-DOC-INF-010,SEN,Comprobante de retención ISLR,confidencial,false
+AGD-SEN-DOC-INF-011,SEN,Libro de compras,confidencial,false
+AGD-SEN-DOC-INF-012,SEN,Libro de ventas,confidencial,false
+AGD-SEN-DOC-INF-013,SEN,Declaración y acuse de IVA,confidencial,false
+AGD-SEN-DOC-INF-014,SEN,Declaración y acuse de ISLR,confidencial,false
+AGD-SEN-DOC-INF-015,SEN,Declaración y soporte de IGTF / otros tributos,confidencial,false
+AGD-SEN-DOC-INF-016,SEN,"Requerimientos, providencias y respuestas",confidencial,false
+AGD-SEN-DOC-INF-017,SEN,Conciliación fiscal con ERP y cuentas por pagar/cobrar,confidencial,false
+AGD-SEN-DOC-INF-018,SEN,"Checklist de cierre fiscal, archivo y auditoría",confidencial,false
